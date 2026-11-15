@@ -25,8 +25,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment and secrets
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -40,7 +38,6 @@ desktop.ini
 
 # IDE and editors
 .idea/
-.vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
 *.suo
@@ -55,3 +52,4 @@ desktop.ini
 tmp/
 *.bak
 *.cache
+config.bat
