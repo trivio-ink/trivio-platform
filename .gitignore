@@ -56,3 +56,6 @@ config.bat
 
 # Environment variables
 !.env.example
+
+# Environment secrets & malware drop folders
+!.env*.example
